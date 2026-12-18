@@ -2,6 +2,21 @@
 
 ---
 
+## Commands
+
+#### `stash`
+
+stash your changes without commiting them.
+
+```bash
+# stash your changes away (reverts the project to a clean state)
+git stash 
+# retrieve changes and reapply them
+git stash pop
+```
+
+---
+
 ## Submodules
 
 consider the structure below, with a repo named `root` containing a submodule named `sub`.
